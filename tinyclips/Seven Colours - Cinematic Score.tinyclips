@@ -1,0 +1,418 @@
+{
+  "schemaVersion": 4,
+  "id": "b9955727-9de7-4e32-b200-a56930cca78d",
+  "name": "Seven Colours - Cinematic Score",
+  "createdAt": "2027-01-01T11:54:34.983640Z",
+  "modifiedAt": "2027-01-01T11:54:34.983640Z",
+  "lastOpenedAt": "2027-01-01T11:54:34.983640Z",
+  "app": {
+    "platform": "windows",
+    "version": "3.0.0.0"
+  },
+  "keepSources": true,
+  "sources": {
+    "screen": {
+      "file": "Hexagon-Universe-Corrected-Silent.mp4",
+      "width": 1280,
+      "height": 720,
+      "frameRate": 24,
+      "duration": 24.0,
+      "external": false
+    },
+    "camera": null,
+    "events": null
+  },
+  "mediaSources": [
+    {
+      "id": "41bf967f-bbea-4ba5-b27d-cf777c2bdb55",
+      "kind": "flatVideo",
+      "sources": {
+        "screen": {
+          "file": "Hexagon-Universe-Corrected-Silent.mp4",
+          "width": 1280,
+          "height": 720,
+          "frameRate": 24,
+          "duration": 24.0,
+          "external": false
+        },
+        "camera": null,
+        "events": null
+      }
+    }
+  ],
+  "timeline": {
+    "clips": [
+      {
+        "id": "4efbfb8d-8913-43d4-8e88-c12c353b8e4b",
+        "sourceId": "41bf967f-bbea-4ba5-b27d-cf777c2bdb55",
+        "name": "Seven Colours - original animation",
+        "sourceStart": 0,
+        "sourceEnd": 24,
+        "edits": {
+          "trimStart": 0,
+          "trimEnd": 24,
+          "cuts": [],
+          "speed": []
+        },
+        "screen": {
+          "cornerRadius": 0,
+          "shadow": 0,
+          "crop": null
+        },
+        "camera": {
+          "shape": "circle",
+          "cornerRadius": 0.12,
+          "mirror": true,
+          "borderWidth": 0,
+          "borderColor": "#FFFFFF",
+          "shadow": 0.35,
+          "crop": null,
+          "cutout": "none"
+        },
+        "scenes": [
+          {
+            "start": 0,
+            "layout": "screen",
+            "bubble": {
+              "anchor": "bottomRight",
+              "size": 0.24,
+              "offsetX": 0,
+              "offsetY": 0
+            },
+            "split": {
+              "cameraSide": "trailing",
+              "cameraFraction": 0.3
+            },
+            "transition": {
+              "kind": "cut",
+              "duration": 0.35
+            }
+          }
+        ],
+        "zooms": [],
+        "audio": {
+          "muted": true,
+          "volume": 0,
+          "systemVolume": 0,
+          "microphoneVolume": 0
+        },
+        "overlays": {
+          "clicks": {
+            "enabled": false,
+            "color": "#0A84FF",
+            "size": 40,
+            "strokeWidth": 3,
+            "opacity": 0.85,
+            "duration": 0.45
+          },
+          "cursor": {
+            "enabled": false,
+            "size": 1,
+            "smoothing": 0.5,
+            "hideWhenIdle": false,
+            "idleDelay": 2
+          },
+          "branding": false,
+          "annotations": [],
+          "captions": {
+            "enabled": false,
+            "size": "medium",
+            "position": "bottom",
+            "appearance": "classicOutline"
+          }
+        },
+        "captions": {
+          "cues": []
+        }
+      }
+    ],
+    "audioSources": [
+      {
+        "id": "20384cee-f7f4-4029-88e2-a7c6984a96fe",
+        "file": "narration-score-01.wav",
+        "duration": 5.833333333333333
+      },
+      {
+        "id": "a68cebb0-515f-4a83-b566-a2dccfb3a222",
+        "file": "narration-score-02.wav",
+        "duration": 2.9166666666666665
+      },
+      {
+        "id": "85ed0112-609c-4237-9094-e32ff0388ca6",
+        "file": "narration-score-03.wav",
+        "duration": 4.083333333333333
+      },
+      {
+        "id": "d41d408c-84ce-4637-85cb-10ca7877ff4c",
+        "file": "narration-score-04.wav",
+        "duration": 0.75
+      },
+      {
+        "id": "90e49681-8a55-4f86-a45a-68b6b4ebbd3c",
+        "file": "narration-score-05.wav",
+        "duration": 3.75
+      },
+      {
+        "id": "f55314d1-f51b-4a67-8223-c479122b4095",
+        "file": "narration-score-06.wav",
+        "duration": 2.2083333333333335
+      },
+      {
+        "id": "95723754-73ab-4856-a3aa-c3539a6e715b",
+        "file": "narration-score-07.wav",
+        "duration": 4.458333333333333
+      }
+    ],
+    "audioClips": [
+      {
+        "id": "9148b8fb-677a-4abf-8791-8efcdbd89d82",
+        "sourceId": "20384cee-f7f4-4029-88e2-a7c6984a96fe",
+        "name": "01 - Planar tiling",
+        "projectStart": 0.0,
+        "sourceStart": 0,
+        "sourceEnd": 5.833333333333333,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "59efb1df-6872-4387-a1fe-f170a256c5a7",
+        "sourceId": "a68cebb0-515f-4a83-b566-a2dccfb3a222",
+        "name": "02 - Leaving the plane",
+        "projectStart": 5.833333333333333,
+        "sourceStart": 0,
+        "sourceEnd": 2.9166666666666665,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "74bfbcae-8a51-4eff-821b-70561515a4d5",
+        "sourceId": "85ed0112-609c-4237-9094-e32ff0388ca6",
+        "name": "03 - Folding the hexagons",
+        "projectStart": 8.75,
+        "sourceStart": 0,
+        "sourceEnd": 4.083333333333333,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "679f8471-f94c-4f47-9216-9ce6fd6af3a7",
+        "sourceId": "d41d408c-84ce-4637-85cb-10ca7877ff4c",
+        "name": "04 - Seven levels",
+        "projectStart": 12.833333333333334,
+        "sourceStart": 0,
+        "sourceEnd": 0.75,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "be17b22d-4c43-4f90-a069-42e69c25a956",
+        "sourceId": "90e49681-8a55-4f86-a45a-68b6b4ebbd3c",
+        "name": "05 - Outward expansion",
+        "projectStart": 13.583333333333334,
+        "sourceStart": 0,
+        "sourceEnd": 3.75,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "4add54a9-4241-4637-b78b-95ab986c47f7",
+        "sourceId": "f55314d1-f51b-4a67-8223-c479122b4095",
+        "name": "06 - Cosmic reveal",
+        "projectStart": 17.333333333333332,
+        "sourceStart": 0,
+        "sourceEnd": 2.2083333333333335,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "cc2c7293-dd1e-4d88-a660-543c094825d4",
+        "sourceId": "95723754-73ab-4856-a3aa-c3539a6e715b",
+        "name": "07 - Final question and fade",
+        "projectStart": 19.541666666666668,
+        "sourceStart": 0,
+        "sourceEnd": 4.458333333333333,
+        "volume": 1,
+        "muted": false
+      }
+    ]
+  },
+  "canvas": {
+    "size": {
+      "width": 1280,
+      "height": 720
+    },
+    "aspect": "auto",
+    "padding": 0,
+    "background": {
+      "style": "solid",
+      "preset": null,
+      "primary": "#111827",
+      "secondary": null,
+      "gradientDirectionDegrees": 0,
+      "image": null
+    }
+  },
+  "screen": {
+    "cornerRadius": 0,
+    "shadow": 0,
+    "crop": null
+  },
+  "camera": {
+    "shape": "circle",
+    "cornerRadius": 0.12,
+    "mirror": true,
+    "borderWidth": 0,
+    "borderColor": "#FFFFFF",
+    "shadow": 0.35,
+    "crop": null,
+    "cutout": "none"
+  },
+  "scenes": [
+    {
+      "start": 0,
+      "layout": "screen",
+      "bubble": {
+        "anchor": "bottomRight",
+        "size": 0.24,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "split": {
+        "cameraSide": "trailing",
+        "cameraFraction": 0.3
+      },
+      "transition": {
+        "kind": "cut",
+        "duration": 0.35
+      }
+    }
+  ],
+  "zooms": [],
+  "edits": {
+    "trimStart": 0,
+    "trimEnd": 24,
+    "cuts": [],
+    "speed": []
+  },
+  "audio": {
+    "muted": true,
+    "volume": 0,
+    "systemVolume": 0,
+    "microphoneVolume": 0
+  },
+  "overlays": {
+    "clicks": {
+      "enabled": false,
+      "color": "#0A84FF",
+      "size": 40,
+      "strokeWidth": 3,
+      "opacity": 0.85,
+      "duration": 0.45
+    },
+    "cursor": {
+      "enabled": false,
+      "size": 1,
+      "smoothing": 0.5,
+      "hideWhenIdle": false,
+      "idleDelay": 2
+    },
+    "branding": false,
+    "annotations": [],
+    "captions": {
+      "enabled": false,
+      "size": "medium",
+      "position": "bottom",
+      "appearance": "classicOutline"
+    }
+  },
+  "captions": {
+    "cues": []
+  },
+  "highlights": [
+    {
+      "id": "47ae0fa9-eed8-41e1-b4ac-275a926deb9c",
+      "name": "01 - Planar tiling",
+      "in": {
+        "clipId": "4efbfb8d-8913-43d4-8e88-c12c353b8e4b",
+        "sourceTime": 0.0
+      },
+      "out": {
+        "clipId": "4efbfb8d-8913-43d4-8e88-c12c353b8e4b",
+        "sourceTime": 5.833333333333333
+      }
+    },
+    {
+      "id": "e6674bac-41c7-4cd1-a41d-6a8f66bc4c6c",
+      "name": "02 - Leaving the plane",
+      "in": {
+        "clipId": "4efbfb8d-8913-43d4-8e88-c12c353b8e4b",
+        "sourceTime": 5.833333333333333
+      },
+      "out": {
+        "clipId": "4efbfb8d-8913-43d4-8e88-c12c353b8e4b",
+        "sourceTime": 8.75
+      }
+    },
+    {
+      "id": "ec6a3840-618a-46b0-9d3b-e7c0f9ee12a8",
+      "name": "03 - Folding the hexagons",
+      "in": {
+        "clipId": "4efbfb8d-8913-43d4-8e88-c12c353b8e4b",
+        "sourceTime": 8.75
+      },
+      "out": {
+        "clipId": "4efbfb8d-8913-43d4-8e88-c12c353b8e4b",
+        "sourceTime": 12.833333333333334
+      }
+    },
+    {
+      "id": "e0377db9-c310-4c78-8051-68e07d5b875c",
+      "name": "04 - Seven levels",
+      "in": {
+        "clipId": "4efbfb8d-8913-43d4-8e88-c12c353b8e4b",
+        "sourceTime": 12.833333333333334
+      },
+      "out": {
+        "clipId": "4efbfb8d-8913-43d4-8e88-c12c353b8e4b",
+        "sourceTime": 13.583333333333334
+      }
+    },
+    {
+      "id": "ae537da8-ad2b-4e65-b980-bf971c2bab03",
+      "name": "05 - Outward expansion",
+      "in": {
+        "clipId": "4efbfb8d-8913-43d4-8e88-c12c353b8e4b",
+        "sourceTime": 13.583333333333334
+      },
+      "out": {
+        "clipId": "4efbfb8d-8913-43d4-8e88-c12c353b8e4b",
+        "sourceTime": 17.333333333333332
+      }
+    },
+    {
+      "id": "791c26ad-01bf-4b3c-a95e-b4ad924275dd",
+      "name": "06 - Cosmic reveal",
+      "in": {
+        "clipId": "4efbfb8d-8913-43d4-8e88-c12c353b8e4b",
+        "sourceTime": 17.333333333333332
+      },
+      "out": {
+        "clipId": "4efbfb8d-8913-43d4-8e88-c12c353b8e4b",
+        "sourceTime": 19.541666666666668
+      }
+    },
+    {
+      "id": "5e6a111a-7b59-4cbe-b92d-37548a620929",
+      "name": "07 - Final question and fade",
+      "in": {
+        "clipId": "4efbfb8d-8913-43d4-8e88-c12c353b8e4b",
+        "sourceTime": 19.541666666666668
+      },
+      "out": {
+        "clipId": "4efbfb8d-8913-43d4-8e88-c12c353b8e4b",
+        "sourceTime": 24.0
+      }
+    }
+  ],
+  "exports": []
+}
